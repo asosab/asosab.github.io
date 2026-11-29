@@ -267,8 +267,8 @@ permalink: /cv/
   <h2>Intereses</h2>
   <p class="cv-summary">
     Emprendimiento, experimentacion con alimentos, fotografia, exploracion tecnologica,
-    inclusion digital, educacion, construccion de comunidad, bienestar natural, tiro con arco,
-    deportes de precision, desarrollo al aire libre.
+    inclusion digital, educacion, construccion de comunidad, bienestar natural, tiro con
+    arco recurvo, deportes de precision, juegos de rol, desarrollo al aire libre.
   </p>
 </section>
 

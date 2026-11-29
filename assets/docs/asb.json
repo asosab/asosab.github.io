@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "1.2",
-    "last_updated": "2026-11-19",
+    "version": "1.3",
+    "last_updated": "2026-11-29",
     "purpose": "Master professional and personal profile knowledge base for generating targeted CVs, bios and positioning narratives",
     "language": ["es", "en"]
   },
@@ -669,7 +669,8 @@
     "Natural wellness",
     "Archery",
     "Precision sports",
-    "Outdoor development"
+    "Outdoor development",
+    "Tabletop role-playing games"
   ],
 
   "career_narratives": {
@@ -931,7 +932,8 @@
       "end_date": null,
       "current": true,
       "details": [
-        "Active recurve archery practitioner",
+        "Active recurve archery practitioner for over a year",
+        "Regular practice session every Saturday for the last six months",
         "Promotes weekly recreational events and precision-based competitions",
         "Facilitates Friday gamified target challenges",
         "Encourages community participation through skill-building dynamics"
@@ -942,6 +944,24 @@
         "discipline",
         "event facilitation",
         "community engagement"
+      ]
+    },
+    {
+      "activity": "Tabletop Role-Playing Games",
+      "format": "Online campaign",
+      "start_date": "2026-09",
+      "end_date": null,
+      "current": true,
+      "details": [
+        "Weekly medieval-fantasy tabletop RPG sessions played online every Sunday",
+        "Party shared with his son Maximiliano and a group of friends",
+        "Campaign sustained for two months"
+      ],
+      "competencies_developed": [
+        "collaborative storytelling",
+        "improvisation",
+        "group coordination",
+        "family bonding"
       ]
     },
     {
