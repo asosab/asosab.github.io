@@ -73,13 +73,19 @@ permalink: /cv/
   <h2>Experiencia profesional</h2>
 
   <div style="margin-bottom: 24px;">
-    <h3>Somos 10⁷</h3>
-    <p class="cv-meta"><span class="cv-role">Host, entrevistador y editor de postproducción</span> · Santa Cruz, Bolivia · Mar 2026 – presente</p>
+    <h3><a href="https://asosab.github.io/GrazePoint/es/">GrazePoint</a></h3>
+    <p class="cv-meta"><span class="cv-role">Cofundador y desarrollador líder</span> · Santa Cruz, Bolivia · Nov 2026 – presente</p>
+    <p class="cv-summary">
+      App web abierta de asesoría de pastoreo, usable en cualquier predio del
+      mundo: cruza los datos de campo con observación de la Tierra de la NASA
+      (POWER, MODIS NDVI, SMAP) y SoilGrids. Galardón «App with the Greatest
+      Local Impact» en el NASA Space Apps Challenge 2026.
+    </p>
     <ul class="cv-list">
-      <li>Dirección narrativa y presentación de episodios</li>
-      <li>Entrevistas en profundidad con investigación previa</li>
-      <li>Flujo completo de postproducción de audio/video</li>
-      <li>Publicación y distribución de contenido</li>
+      <li>Reloj de rebrote por potrero y balance forrajero del hato</li>
+      <li>Rotación rankeada y ventana de siembra según suelo y lluvia</li>
+      <li>Informe PDF listo para WhatsApp y alertas por bot de Telegram</li>
+      <li>Bilingüe ES/EN, corre en el navegador, código abierto</li>
     </ul>
   </div>
 

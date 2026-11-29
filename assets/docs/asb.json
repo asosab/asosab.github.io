@@ -320,14 +320,14 @@
     },
 
     {
-      "company": "GrazePoint — NASA Space Apps Challenge 2026",
+      "company": "GrazePoint",
       "industry": "AgTech / Open Source / Space Data",
       "role": "Co-founder & Lead Developer",
       "location": "Santa Cruz de la Sierra, Bolivia",
       "start_date": "2026-11-14",
-      "end_date": "2026-11-15",
+      "end_date": null,
       "current": true,
-      "context": "Equipo «elay puej» (dos integrantes: Alejandro Sosa y Leonardo) en el reto oficial «Adapting farms with NASA data». La app se construyó en unas 12 horas durante el hackathon y se presentó ante el jurado el 15 de noviembre. Código abierto; el backend corre en api.statetty.com.",
+      "context": "Producto web en producción, usable en cualquier predio del mundo. Nació en el NASA Space Apps Challenge 2026 (equipo «elay puej», dos integrantes: Alejandro Sosa y Leonardo) dentro del reto oficial «Adapting farms with NASA data»: la primera versión se construyó en unas 12 horas y se presentó ante el jurado el 15 de noviembre. Validado en campo con Hacienda Patiño. Código abierto (MIT); el backend corre en api.statetty.com.",
       "award": {
         "title": "App with the Greatest Local Impact",
         "category": "Local Impact",
@@ -335,28 +335,39 @@
         "date": "2026-11-15",
         "note": "Reconocimiento local entregado en podio durante las defensas del evento."
       },
+      "product": {
+        "status": "Live product, globally usable",
+        "access": "Runs in the browser, no install. Sign up with email + 6-digit code, or one-click demo access.",
+        "coverage": "Global: every data source is a worldwide dataset (NASA POWER, NASA GIBS/MODIS, SMAP L4, SoilGrids, Esri imagery), so the app works for any farm on Earth",
+        "languages": ["es", "en"],
+        "license": "MIT",
+        "telegram_bot": "@grazepoint_bot"
+      },
       "project": {
         "name": "GrazePoint",
-        "description": "App web abierta que recomienda qué sembrar y cuándo rotar en un predio ganadero: cruza el suelo medido (o SoilGrids si falta) con observación de la Tierra de la NASA — lluvia y temperatura POWER, NDVI MODIS cada 8 días, humedad de raíz SMAP — y devuelve una rotación rankeada, la ventana de siembra forrajera, el estado de cada potrero (listo / en punto / pasado) y el total de forraje estimado por aforos calibrados contra NDVI.",
+        "description": "App web abierta de asesoría de pastoreo: cuándo entra el lote al potrero y qué sembrar después. Cruza el predio medido (o SoilGrids si falta) con observación de la Tierra de la NASA — lluvia y temperatura POWER, NDVI MODIS, humedad de raíz SMAP — y devuelve una rotación rankeada, la ventana de siembra forrajera, el estado de cada potrero (listo / en punto / pasado) y el balance forrajero del hato.",
         "features": [
           "Mapa satelital con dibujo de parcelas y predios",
-          "Importación de polígonos: KML, KMZ, SHP, GeoJSON, GPX, CSV, WKT y GeoPDF",
-          "Ficha de parcela: historial de siembras, mediciones de suelo, aforos",
-          "Análisis con climatología NASA POWER por coordenada",
+          "Importación de polígonos: KML, KMZ, SHP, GeoJSON, GPX, CSV, WKT y GeoPDF, con reproyección UTM vía proj4",
+          "Ficha de parcela: historial de siembras, análisis de suelo PRIAS, aforos",
           "Reloj de rebrote por potrero con días efectivos ponderados por humedad y temperatura",
           "Detección de pastoreos/cortes no anotados por caídas de NDVI",
+          "Balance forrajero: días de cobertura del hato contra forraje estimado (regresión kgDM/ha–NDVI calibrada con aforos)",
+          "Capas raster abiertas con viaje en el tiempo: NASA GIBS (NDVI, temperatura superficial, SMAP, lluvia MERRA-2, focos de calor), SoilGrids WMS y Esri, con slider de seis meses atrás/adelante",
+          "Decodificación de tiles GIBS a valores reales muestreados en grilla sobre el polígono completo, no en un vértice",
           "Informe PDF pensado para WhatsApp y alertas automáticas por bot de Telegram",
           "Bilingüe ES/EN"
         ],
         "domain_partner": "Hacienda Patiño (Santa Cruz) — validación de campo con la directora Sueleen Peña Medina y su técnico",
-        "tech_stack": ["JavaScript", "Express", "MongoDB", "NASA POWER API", "MODIS NDVI", "SMAP", "SoilGrids", "Leaflet/Esri tiles", "Telegram Bot API", "PDF generation"],
+        "tech_stack": ["JavaScript", "Express", "MongoDB", "NASA POWER API", "NASA GIBS WMTS", "MODIS NDVI", "SMAP", "SoilGrids", "Leaflet/Esri tiles", "proj4", "Telegram Bot API", "PDF generation"],
         "urls": {
           "landing": "https://asosab.github.io/GrazePoint/es/",
           "app": "https://asosab.github.io/GrazePoint/es/app/",
+          "repo": "https://github.com/asosab/GrazePoint",
           "event_site": "https://asosab.github.io/NSAC/es/"
         }
       },
-      "domains": ["hackathon", "agtech", "geospatial data", "NASA open data", "open source", "rapid prototyping", "full-stack development"]
+      "domains": ["agtech", "web product", "global coverage", "geospatial data", "NASA open data", "open source", "rapid prototyping", "full-stack development"]
     },
 
     {
