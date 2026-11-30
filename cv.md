@@ -74,7 +74,7 @@ permalink: /cv/
 
   <div style="margin-bottom: 24px;">
     <h3><a href="https://asosab.github.io/GrazePoint/es/">GrazePoint</a></h3>
-    <p class="cv-meta"><span class="cv-role">Cofundador y desarrollador líder</span> · Santa Cruz, Bolivia · Nov 2026 – presente</p>
+    <p class="cv-meta"><span class="cv-role">Fundador y desarrollador líder</span> · Santa Cruz, Bolivia · Nov 2026 – presente</p>
     <p class="cv-summary">
       App web abierta de asesoría de pastoreo, usable en cualquier predio del
       mundo: cruza los datos de campo con observación de la Tierra de la NASA
@@ -132,8 +132,9 @@ permalink: /cv/
 
   <div style="margin-bottom: 24px;">
     <h3>Gobierno Autónomo Municipal de Santa Cruz</h3>
-    <p class="cv-meta"><span class="cv-role">Director de Call Center</span> · Santa Cruz, Bolivia · Abr 2019 – Jun 2021</p>
+    <p class="cv-meta"><span class="cv-role">Fundador y director de Call Center</span> · Santa Cruz, Bolivia · Abr 2019 – Jun 2021</p>
     <ul class="cv-list">
+      <li>Creó el servicio y lo puso en funcionamiento</li>
       <li>Escaló la operación de 7 a 50 operadores</li>
       <li>Implementó soporte 24/7</li>
       <li>Habilitó operaciones remotas</li>
